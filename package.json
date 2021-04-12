@@ -1,7 +1,0 @@
-{
-  "name": "poc-kafka-docker",
-  "private": true,
-  "dependencies": {
-    "node": "^15.12.0"
-  }
-}
